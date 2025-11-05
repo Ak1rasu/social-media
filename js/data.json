@@ -1,0 +1,82 @@
+[
+    {
+        "user": "Vivien_on_the_hunt",
+        "likes": 201,
+        "text": "Black coat, white shoes, black hat, caddilac, yeah the boy's a time bomb",
+        "date": "2025-09-20",
+        "profileImage": "images/avatar1.jpg",
+        "postImage": "images/post1.jpg"
+    },
+    {
+        "user": "PixelNomad",
+        "likes": 87,
+        "text": "Coffee tastes better when it's earned after an all-nighter coding.",
+        "date": "2025-09-21",
+        "profileImage": "images/avatar2.jpg",
+        "postImage": "images/post2.jpg"
+    },
+    {
+        "user": "ArtFanatic",
+        "likes": 150,
+        "text": "New painting finished today!",
+        "date": "2025-09-22",
+        "profileImage": "images/avatar3.jpg",
+        "postImage": "images/post3.jpg"
+    },
+    {
+        "user": "TravelBug",
+        "likes": 95,
+        "text": "Exploring the mountains, loving the view!",
+        "date": "2025-09-23",
+        "profileImage": "images/avatar1.jpg",
+        "postImage": "images/post1.jpg"
+    },
+    {
+        "user": "FoodieLife",
+        "likes": 300,
+        "text": "Best breakfast ever! 🥑🍳",
+        "date": "2025-09-24",
+        "profileImage": "images/avatar2.jpg",
+        "postImage": "images/post2.jpg"
+    },
+    {
+        "user": "CodeMaster",
+        "likes": 180,
+        "text": "Debugging all night… coffee helps.",
+        "date": "2025-09-25",
+        "profileImage": "images/avatar3.jpg",
+        "postImage": "images/post3.jpg"
+    },
+    {
+        "user": "NatureVibes",
+        "likes": 210,
+        "text": "Sunset walk in the park 🌅",
+        "date": "2025-09-26",
+        "profileImage": "images/avatar1.jpg",
+        "postImage": "images/post1.jpg"
+    },
+    {
+        "user": "MusicLover",
+        "likes": 130,
+        "text": "Practicing guitar again! 🎸",
+        "date": "2025-09-27",
+        "profileImage": "images/avatar2.jpg",
+        "postImage": "images/post2.jpg"
+    },
+    {
+        "user": "PetParent",
+        "likes": 250,
+        "text": "Cats are life 🐱",
+        "date": "2025-09-28",
+        "profileImage": "images/avatar3.jpg",
+        "postImage": "images/post3.jpg"
+    },
+    {
+        "user": "FitnessFreak",
+        "likes": 175,
+        "text": "Morning run complete!",
+        "date": "2025-09-29",
+        "profileImage": "images/avatar1.jpg",
+        "postImage": "images/post1.jpg"
+    }
+]
